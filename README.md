@@ -122,3 +122,4 @@ The patch codec accepts the legacy `3105PATCH\0bplist` envelope and the current 
 
 Runtime patching performs a persistent backup immediately before overwrite. Restore verifies the active replacement digest and restores the exact original bytes; after successful restore, transaction backup/staging artifacts are removed. The `.3105` library package is retained so the same patch can be enabled again and receives a fresh backup.
 "# 3105Menu" 
+"# 3105Menu" 
